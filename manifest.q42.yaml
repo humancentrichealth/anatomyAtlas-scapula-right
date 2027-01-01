@@ -81,3 +81,13 @@ hero_3d_v2_upgrade:
   chromophore_sidecar: "dist/scapula-right-hero-v2.emf_chromophores.json"
   unified_hmc_v2: "dist/scapula-right-hero-v2.hmc"
   surface_rgba_sections: 0
+odrl_policy:
+  policy_id: "PC-PAYDOWN-1.0"
+  attribution_required: true
+  free_for_natural_persons: true
+  perpetual_fees_prohibited: true
+  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
+maturity_tier: "M0"
+provenance:
+  was_derived_from: "urn:sha256:2f50e52dca638f1e2c2592b570a07842ccfba25f28efbe8cf5b620fe6c1efb85"
+  pre_upgrade_sha256: "2f50e52dca638f1e2c2592b570a07842ccfba25f28efbe8cf5b620fe6c1efb85"
